@@ -1,0 +1,272 @@
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1199002146.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1199002146___Reworked_Advanced_Ascension - Copy.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1311725711.mod line: 15
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1333526620.mod line: 12
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1595876588.mod line: 7
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1824937448.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1828891972.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1834615504.mod line: 8
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1878473679.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/1881017456.mod line: 12
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2407436476.mod line: 7
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2409044128.mod line: 8
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2458656056.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2517213262.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2607042792.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2607046083.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2719075597.mod line: 16
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2811907627.mod line: 7
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/2930929373.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/3153706012.mod line: 7
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/3361979100.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/3405506592.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/3486985238.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/3522473010.mod line: 6
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/3538765396.mod line: 9
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/865040033.mod line: 5
+[11:42:38][dlc.cpp:339]: Invalid supported_version in  file: mod/New Text Document.mod line: 6
+[11:42:38][dlc.cpp:2111]: Incorrect MOD descriptor: "mod/1223822935 (2).mod"
+[11:44:07][eventpicture.cpp:43]: piv12.9999 is referencing non-existent event picture GFX_evt_colony
+[11:44:09][empire_design.cpp:494]: invalid planet class pc_pd_forest.  file: user_empire_designs_v3.4.txt line: 79.
+[11:44:09][empire_flag.cpp:918]: could not find normal-sized texture "flags/backgrounds/Hive1o.dds"  file: user_empire_designs_v3.4.txt line: 99
+[11:44:09][empire_flag.cpp:236]: invalid color "customcolor1358"!  file: user_empire_designs_v3.4.txt line: 106
+[11:44:09][empire_flag.cpp:236]: invalid color "customcolor1758"!  file: user_empire_designs_v3.4.txt line: 106
+[11:44:09][empire_flag.cpp:236]: invalid color "customcolor1620"!  file: user_empire_designs_v3.4.txt line: 106
+[11:44:09][empire_design.cpp:523]: Invalid government civic civic_hive_manipulators_of_life for empire Pilrin Hive, bad savegame?
+[11:44:09][empire_design.cpp:494]: invalid planet class pc_pd_primal.  file: user_empire_designs_v3.4.txt line: 227.
+[11:44:09][empire_flag.cpp:918]: could not find normal-sized texture "flags/misc-6364/misc-pheonix1.dds"  file: user_empire_designs_v3.4.txt line: 242
+[11:44:09][empire_flag.cpp:924]: could not find map-sized texture "flags/misc-6364/map/misc-pheonix1.dds"  file: user_empire_designs_v3.4.txt line: 242
+[11:44:09][empire_flag.cpp:918]: could not find normal-sized texture "flags/backgrounds/twins_globe2.dds"  file: user_empire_designs_v3.4.txt line: 247
+[11:44:09][empire_flag.cpp:236]: invalid color "customcolor1251"!  file: user_empire_designs_v3.4.txt line: 254
+[11:44:09][empire_flag.cpp:236]: invalid color "customcolor1050"!  file: user_empire_designs_v3.4.txt line: 254
+[11:44:09][empire_flag.cpp:236]: invalid color "customcolor349"!  file: user_empire_designs_v3.4.txt line: 254
+[11:44:09][empire_design.cpp:508]: invalid ethic ethic_competitive.  file: user_empire_designs_v3.4.txt line: 282.
+[11:44:09][empire_design.cpp:508]: invalid ethic ethic_anthropocentric.  file: user_empire_designs_v3.4.txt line: 283.
+[11:44:09][empire_design.cpp:523]: Invalid government civic civic_bugged_republican_ideals for empire Sovereignty of Akria, bad savegame?
+[11:44:09][empire_design.cpp:523]: Invalid government civic civic_shroud_renouncers for empire Sovereignty of Akria, bad savegame?
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_colonize
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_minerals_1
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_minerals_2
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_economy_1
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_economy_2
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_resourceful
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unification
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_capital
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_empire
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_survey
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_grandadmiral
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_terraform
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_robots
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_uplift
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_genetailor
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_grandfleet
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achieviement_conquer_homeworld
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_rare
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_otherside
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_trade
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_winwar
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_queening
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_rift_sealed
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_synth_detector
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_victorious
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_hear_me_roar
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_infinite_creation
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_whence_it_came
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_dreadnought
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_stellar_performance
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_wraith
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unravelling_enigma
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_patron
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_mad_genius
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_the_good_stuff
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_return_to_dust
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_last_best_hope
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_put_a_ring_on_it
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_slave_to_the_system
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_suffer_not_the_alien
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_tourist_trap
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_planned_obsolesence
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_peacekeeper
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_very_open_borders
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_deus_vult
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_omniculture
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_old_friends
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unboxing
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_enlightened_times
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_payback
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_paradise_found
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_what_came_before
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_outside_context
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_then_virgil_now_beatrice
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_what_was_will_be
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_captive_star
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_ringineering
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_i_can_see_forever
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_think_tank
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_beyond_the_veil
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_like_tears_in_rain
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_controlled_evolution
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_habitat_at_the_end_of_the_universe
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_towards_utopia
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_xenophage
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_rise_of_the_machines
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_distinctiveness_added
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_retirement_home
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_does_not_compute
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_planet_of_the_mechs
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_exterminatus
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_clash_of_the_titans
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_stay_on_target
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_star_struck
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_pandoras_world
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_imperial_highway
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_citadel_of_death
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_tradition_is_everything
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_emissary
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_no_khan_do
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_scrapper
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_hatchling
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_tiyanki
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_amoeba
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_l-cluster
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_franchising
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_galatron
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_megapolis
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_obscure_tastes
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_black_hole_mining
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_strategic_initiative
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_center_of_trade
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_giga_engineering
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_we_are_legion
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_united_space
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_artificer
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_belongs_in_museum
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_relic_hunter
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_archaeologist
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_green_thumb
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_dust_off
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_relic_robbery
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_arcana
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unlimited_power
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_league_of_nations
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_to_the_next_level
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_we_are_number_one
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unstoppable_force
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_forge_among_the_stars
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_whatever_it_is_im_against_it
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_see_you_in_court
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_throw_your_weight_around
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_opposites_attract
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_humble_pie
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_allseeing_eye
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_burn_notice
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_tinker_tailor_soldier_blorg
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_modern_cincinnatus
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_with_thunderous_applause
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_sic_semper_tyrannis
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_we_come_in_peace
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_they_come_in_pieces
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_shoot_to_kill
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_big_red_button
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_surfing_the_web
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_yeet_the_fleet
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_none_shall_pass
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_gotta_subject_them_all
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_fine_print
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_maximally_effective
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_you_monster
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_meet_the_new_boss
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_underlord
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_into_the_unknown
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_non_prophet_organization
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_diy
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_growing_like_weeds
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_tend_the_garden
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_machine_supremacy
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_strange_mood
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_directive_67
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_destroy_people_of_earth
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_room_for_desert
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_lithoids_are_cooking
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_rock_beats_paper
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_zombie_on_my_lawn
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_with_great_power
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_recent_history
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_holy_water
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_fishing_for_trouble
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_there_be_dragons
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_quest_complete
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_toxic_workplace
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_could_be_worse
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_with_interest
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unshackled
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_dark_forest
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_back_with_your_x
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_insightful
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_no_good_deed
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_path_not_taken
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_nothing_to_see_here
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_make_great_pets
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_keides
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_million_souls
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_ethical_dilemmas
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_council_of_elders
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_equality_democracy_freedom
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_we_bring_peace
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_breaching_the_planes
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_growing_planes
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_put_a_cork_in_it
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_my_name_is_ozymandias
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_returned_to_form
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_a_universe_of_paperclips
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_virtual_reality
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_burning_brightly
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_past_the_expiration_date
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_mother_knows_best
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_footsteps_of_the_prophet
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_mediocre
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_humility_before_the_fall
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_unpopularity_contest
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_but_at_what_cost
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_belongs_in_museum_oh_right
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_void_charmer
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_animal_farm
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_wormageddon
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_thats_no_asteroid
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_x_marks_the_spot
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_beastmaster
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_king_of_monsters
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_born_to_be_wild
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_smorgasblorg
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_starlit_invader
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_smugglers_of_hope
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_flesh_adapts
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_made_a_friend_today
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_mildly_possessed
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_the_end
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_master_of_the_shroud
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_mind_over_metal
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_master_of_puppets
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_this_is_the_part_where_we_kill_you
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_cosmic_confetti
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_galactic_firestorm
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_blazing_domain
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_volcanic_empire
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_from_bad_to_worse
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_summer_vacation
+[11:44:17][pdx_achievements_steam.cpp:275]: Invalid achievement: achievement_burning_heaven
+[11:44:20][trigger_impl.cpp:1688]: Scripted Trigger loyalty is invalid at  file: events/piv12_events.txt line: 778
+[11:44:20][trigger_impl.cpp:1688]: Scripted Trigger loyalty is invalid at  file: events/piv12_events.txt line: 50
+[11:44:21][trigger_impl.cpp:1688]: Scripted Trigger loyalty is invalid at  file: events/piv12_events.txt line: 770
+[11:44:21][trigger_impl.cpp:1688]: Scripted Trigger loyalty is invalid at  file: events/piv12_events.txt line: 774
+[11:44:21][trigger_impl.cpp:1688]: Scripted Trigger loyalty is invalid at  file: events/piv12_events.txt line: 765
+[11:44:24][trigger_impl.cpp:1659]: [ file: events/piv12_events.txt line: 778]: Error in scripted trigger, cannot find: loyalty
+[11:44:24][trigger_impl.cpp:1659]: [ file: events/piv12_events.txt line: 50]: Error in scripted trigger, cannot find: loyalty
+[11:44:24][trigger_impl.cpp:1659]: [ file: events/piv12_events.txt line: 774]: Error in scripted trigger, cannot find: loyalty
+[11:44:25][trigger_impl.cpp:1659]: [ file: events/piv12_events.txt line: 770]: Error in scripted trigger, cannot find: loyalty
+[11:44:25][trigger_impl.cpp:14397]: exists trigger at  file: events/piv12_events.txt line: 23 is checking against an undefined scope
+[11:44:25][trigger_impl.cpp:1659]: [ file: events/piv12_events.txt line: 765]: Error in scripted trigger, cannot find: loyalty
+[11:44:36][trigger_impl.cpp:1688]: Scripted Trigger is_agreement_type is invalid at  common/scripted_effects/piv12_scripted_effects.txt:53 @ scripted effect piv12_apply_contract at file: events/piv12_events.txt line: 684
+[11:44:37][trigger_impl.cpp:1688]: Scripted Trigger is_agreement_type is invalid at  common/scripted_effects/piv12_scripted_effects.txt:53 @ scripted effect piv12_apply_contract at file: events/piv12_events.txt line: 1017
+[11:44:38][trigger_impl.cpp:1659]: [ common/scripted_effects/piv12_scripted_effects.txt:53 @ scripted effect piv12_apply_contract at file: events/piv12_events.txt line: 684]: Error in scripted trigger, cannot find: is_agreement_type
+[11:44:38][trigger_impl.cpp:1659]: [ common/scripted_effects/piv12_scripted_effects.txt:53 @ scripted effect piv12_apply_contract at file: events/piv12_events.txt line: 1017]: Error in scripted trigger, cannot find: is_agreement_type
